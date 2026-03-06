@@ -4,7 +4,7 @@
  * Plugin URI: https://example.com/
  * Description: LMS + social platform plugin for Alexandria with shortcode-based frontend blocks, auth, courses, chats, communities, payments, moderation, privacy, analytics and admin tools.
  * Version: 1.0.0
- * Author: OpenAI
+ * Author: IndAlex
  * Text Domain: alexandria-lms-social
  * Requires at least: 6.4
  * Requires PHP: 8.0
