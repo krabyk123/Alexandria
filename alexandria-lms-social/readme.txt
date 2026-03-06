@@ -1,5 +1,5 @@
 === Alexandria LMS Social ===
-Contributors: openai
+Contributors: IndAlex
 Requires at least: 6.4
 Tested up to: 6.7
 Requires PHP: 8.0
