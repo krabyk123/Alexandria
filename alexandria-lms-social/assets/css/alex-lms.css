@@ -1,0 +1,61 @@
+.alex-hero,.alex-top-courses,.alex-about,.alex-footer,.alex-auth,.alex-dashboard,.alex-profile-edit,.alex-my-courses,.alex-instructor-courses,.alex-achievements,.alex-wishlist,.alex-cart,.alex-course-page,.alex-lessons,.alex-lesson-tabs,.alex-friends,.alex-profile,.alex-notifications,.alex-chats,.alex-chat-window,.alex-activity,.alex-communities,.alex-community-page,.alex-editor,.alex-empty,.alex-export,.alex-delete-account,.alex-dashboard-nav{box-sizing:border-box}
+.alex-hero,.alex-top-courses,.alex-about,.alex-footer,.alex-auth,.alex-dashboard,.alex-profile-edit,.alex-my-courses,.alex-instructor-courses,.alex-achievements,.alex-wishlist,.alex-cart,.alex-course-page,.alex-lessons,.alex-lesson-tabs,.alex-friends,.alex-profile,.alex-notifications,.alex-chats,.alex-chat-window,.alex-activity,.alex-communities,.alex-community-page,.alex-editor,.alex-export,.alex-delete-account{margin:24px 0}
+.alex-hero__inner,.alex-auth__panel,.alex-panel,.alex-course-card,.alex-course-page__box,.alex-lesson-tabs__panel,.alex-list__item,.alex-post,.alex-chat-window,.alex-community-card,.alex-editor,.alex-admin-card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:20px;box-shadow:0 8px 30px rgba(15,23,42,.05)}
+.alex-button,.alex-oauth__button,.alex-pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:12px;border:1px solid #d1d5db;text-decoration:none;cursor:pointer;font-weight:600;transition:.2s ease}
+.alex-button--primary,.alex-oauth__button{background:#111827;color:#fff;border-color:#111827}
+.alex-button--secondary{background:#f8fafc;color:#111827}
+.alex-button--ghost,.alex-pill{background:#fff;color:#111827}
+.alex-button:hover,.alex-oauth__button:hover,.alex-pill:hover{transform:translateY(-1px)}
+.alex-grid{display:grid;gap:16px}
+.alex-grid--courses{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.alex-auth__grid,.alex-dashboard__panels,.alex-about,.alex-admin-cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.alex-form{display:grid;gap:12px}
+.alex-form__input,.alex-form__select,.alex-form__textarea,.alex-form__file{width:100%;padding:12px 14px;border:1px solid #d1d5db;border-radius:12px;background:#fff}
+.alex-form__textarea{min-height:110px}
+.alex-form__checkbox{display:flex;gap:10px;align-items:flex-start}
+.alex-section-title,.alex-auth__title{margin:0 0 16px;font-size:1.35rem}
+.alex-hero__title{margin:0 0 10px;font-size:2rem}
+.alex-hero__text,.alex-course-card__excerpt,.alex-post__meta,.alex-list__meta,.alex-community-card__meta,.alex-profile__meta,.alex-course-page__meta{color:#4b5563}
+.alex-hero__actions,.alex-course-card__actions,.alex-post__actions,.alex-community-card__actions{display:flex;flex-wrap:wrap;gap:10px}
+.alex-rating{display:inline-flex;gap:2px;color:#f59e0b}
+.alex-dashboard__header,.alex-profile{display:flex;gap:16px;align-items:center}
+.alex-dashboard__avatar{border-radius:50%}
+.alex-list,.alex-notification-list,.alex-chat-list__items,.alex-community-members{display:grid;gap:12px}
+.alex-cart__item,.alex-chat-list__item,.alex-chat-message,.alex-notification-list__item,.alex-community-member,.alex-course-discussion__item{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #eef2f7}
+.alex-chat-message{display:block}
+.alex-chat-message__author{font-weight:700;margin-bottom:4px}
+.alex-flashes{display:grid;gap:10px;margin-bottom:16px}
+.alex-flash{padding:12px 14px;border-radius:12px}
+.alex-flash--success{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0}
+.alex-flash--error{background:#fef2f2;color:#991b1b;border:1px solid #fecaca}
+.alex-dashboard-nav{margin:18px 0}
+.alex-dashboard-nav__toggle{display:none;padding:10px 14px;border-radius:12px;border:1px solid #d1d5db;background:#fff}
+.alex-dashboard-nav__list{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.alex-dashboard-nav__item{padding:10px 14px;background:#fff;border:1px solid #e5e7eb;border-radius:999px}
+.alex-bar-chart{display:grid;gap:12px;margin:10px 0 24px}
+.alex-bar-chart__row{display:grid;grid-template-columns:140px 1fr 80px;gap:12px;align-items:center}
+.alex-bar-chart__bar{display:block;height:12px;border-radius:999px;background:linear-gradient(90deg,#111827,#4b5563)}
+.alex-admin-cards{margin:16px 0 24px}
+.alex-oauth{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.alex-oauth__button--google{background:#ea4335;border-color:#ea4335}
+.alex-oauth__button--yandex{background:#fc3f1d;border-color:#fc3f1d}
+.alex-oauth__button--vk{background:#0077ff;border-color:#0077ff}
+.alex-empty{padding:18px;border:1px dashed #cbd5e1;border-radius:14px;background:#f8fafc;color:#475569}
+.alex-badges{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.alex-badge{padding:16px;border-radius:14px;background:#f8fafc;border:1px solid #e2e8f0}
+.alex-feature{display:flex;gap:12px;align-items:center;justify-content:center;padding:16px;border-radius:16px;background:#fff;border:1px solid #e5e7eb}
+.alex-feature__icon{font-size:1.5rem}
+.alex-footer{padding:18px 20px;background:#0f172a;color:#fff;border-radius:16px}
+.alex-footer__links{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
+.alex-footer__link{color:#fff;text-decoration:none}
+.alex-post__content p{margin:.4em 0}
+.alex-lesson-tabs__nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.alex-lesson-tabs__tab{padding:10px 14px;border-radius:999px;border:1px solid #d1d5db;background:#fff;cursor:pointer}
+.alex-lesson-tabs__tab.is-active{background:#111827;border-color:#111827;color:#fff}
+.alex-lesson-tabs__panel{display:none}
+.alex-lesson-tabs__panel.is-active{display:block}
+.alex-breadcrumb{display:flex;gap:8px;align-items:center;color:#64748b;margin-bottom:12px}
+.alex-notifications-bell{position:relative;display:inline-flex;align-items:center;gap:8px}
+.alex-notifications-bell__count{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#ef4444;color:#fff;font-size:12px}
+.alex-js-hidden{display:none!important}
+@media (max-width:767px){.alex-dashboard-nav__toggle{display:inline-flex}.alex-dashboard-nav__list{display:none;flex-direction:column}.alex-dashboard-nav__list.is-open{display:flex}.alex-bar-chart__row{grid-template-columns:1fr}}
